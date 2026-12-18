@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title>使用支援｜Encore 收藏簿</title>
+  <style>
+    :root{--paper:#fffafc;--ink:#362a40;--sub:#67596c;--rose:#9f2158;--line:#ead9e5;--a:#fce0ec;--b:#ede7ff}
+    @media(prefers-color-scheme:dark){:root{--paper:#1c1721;--ink:#fff2fb;--sub:#d6c4d4;--rose:#ffa4c9;--line:#4a394e;--a:#462539;--b:#342946}}
+    *{box-sizing:border-box}
+    body{margin:0 auto;padding:0 clamp(1rem,5vw,3rem);max-width:52rem;background:var(--paper);color:var(--ink);font:1.06rem/1.85 system-ui,"PingFang TC","Noto Sans TC",sans-serif;overflow-wrap:anywhere}
+    a{color:var(--rose);text-underline-offset:.22em;text-decoration-thickness:.07em}
+    a:focus-visible{outline:3px solid var(--rose);outline-offset:4px}
+    header,footer{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap;padding:1.4rem 0;font-size:.94rem}
+    header strong{display:inline-flex;align-items:center;gap:.65rem;letter-spacing:.03em}
+    .badge{position:relative;display:inline-grid;place-items:center;width:1.48rem;height:1.93rem;transform:rotate(10deg);border-radius:.34rem;background:#c93679;color:white;font-size:.95rem;box-shadow:-.35rem .09rem 0 -.05rem #a68de7;margin-left:.35rem}
+    .intro{padding:clamp(1.3rem,5vw,2rem);border-radius:1.3rem;background:linear-gradient(115deg,var(--a),var(--b))}
+    h1,h2{line-height:1.45;text-wrap:balance;margin:0}
+    h1{font-size:clamp(1.9rem,6vw,2.65rem);letter-spacing:.035em}
+    h2{font-size:1.24rem}
+    p{margin:.55rem 0 0}
+    section{padding:1.5rem .2rem;border-bottom:1px solid var(--line);scroll-margin-top:1rem}
+    section:last-child{border:none}
+    ol{margin:.6rem 0 0;padding-left:1.5rem}
+    li::marker{color:var(--rose);font-weight:700}
+    li+li{margin-top:.35rem}
+    footer{border-top:1px solid var(--line);color:var(--sub);padding-bottom:2.3rem}
+    .address{display:inline-block;font-weight:700;margin-top:.6rem}
+    @media print{body{--paper:white;--ink:black;--line:#ddd;--rose:#612343}section{break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header>
+    <strong><span class="badge" aria-hidden="true">♥</span>Encore 收藏簿</strong>
+    <a href="privacy.html">隱私權政策</a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>使用支援</h1>
+      <p>查詢記卡、備份與贊助方式。需要協助時，可以直接<a href="#contact">聯絡開發者</a>。</p>
+    </div>
+    <section>
+      <h2>在機台旁怎麼快速對卡？</h2>
+      <p>按收藏簿上方的取景框，拍攝實體卡片或從照片選取。讓左上或左下角的 E2 卡號清晰入鏡，避開燈光反射。也能直接輸入卡號數字，例如 18。裝置辨識的是文字，請核對候選卡的服飾、主色與異圖提示。選取卡片只會打開詳情，按「＋」才會記一張。</p>
+      <p>圖鑑會先顯示原創識別卡。若想使用自己的照片，可在選卡前勾選「將照片設為這張卡的卡面」。請只使用有權使用的圖片。也可以用「粉紅 上衣」或「異圖」搜尋。</p>
+    </section>
+    <section>
+      <h2>怎麼新增或更正一張卡？</h2>
+      <p>點卡面會增加一張，並記為一次抽卡。剛剛點錯時，請用上方的復原箭頭。若要直接修正，點卡號後再點持有數量，輸入正確張數。手動修正會留在操作紀錄，不增加抽卡次數。</p>
+      <p>若要換圖，點卡號後選「更新卡面」，從照片選一張圖，或提供可信任的 HTTPS 圖片網址。網址圖片需要連網。想離線看圖，建議從照片選取。</p>
+    </section>
+    <section>
+      <h2>換手機或從網站搬移收藏</h2>
+      <ol>
+        <li>在舊手機打開「管理」，選擇匯出 JSON 備份。若原本使用網頁版，請在看得到原有收藏的瀏覽器匯出備份。</li>
+        <li>將 JSON 存到新手機可讀取的「檔案」。如果新手機也有收藏，先另存一份備份。</li>
+        <li>在新手機打開「管理」，選擇匯入，找到該 JSON。核對預計持有的種類與總張數後再確認。</li>
+      </ol>
+      <p>App 和網站不會自動同步。匯入會覆蓋備份中列出的卡面及數量。備份若含抽卡紀錄，會取代目前的整份操作紀錄。CSV 只供查閱，無法用來還原。</p>
+    </section>
+    <section>
+      <h2>不小心清空或匯錯檔案怎麼辦？</h2>
+      <p>先不要再匯入或清空。打開「管理」找還原選項，確認是否要回到上一次操作前的版本。App 只保留一份還原檔。若已經刪除 App，請找先前匯出的 JSON 備份。</p>
+    </section>
+    <section>
+      <h2>小額贊助會自動扣款嗎？</h2>
+      <p>不會。你可以在「管理」自願贊助開發者，每次購買都需單獨確認，金額以 Apple 購買畫面為準。贊助不會自動續訂，也不會解鎖功能、提供卡片或增加抽卡次數。所有收藏功能都能免費使用。</p>
+      <p>這是可重複購買的消耗型項目，完成後無須還原。若畫面顯示等待核准，或不確定是否已扣款，請先<a href="https://support.apple.com/zh-tw/118212">查看 Apple 購買記錄</a>，避免重複付款。若有誤購，請依 <a href="https://support.apple.com/zh-tw/118223">Apple 退款說明</a>提出申請。</p>
+    </section>
+    <section id="contact">
+      <h2>聯絡開發者</h2>
+      <p>請來信給 luwenkai，附上 iOS 版本、App 版本、操作步驟和錯誤訊息。截圖請先遮住個人資料。無須提供 Apple 帳號密碼、付款資料或完整收藏檔。</p>
+      <a class="address" href="mailto:dailyworklab@gmail.com">dailyworklab@gmail.com</a>
+    </section>
+  </main>
+  <footer>
+    <span>Encore 收藏簿 · iOS 1.0</span>
+    <a href="privacy.html">隱私權政策</a>
+  </footer>
+</body>
+</html>
